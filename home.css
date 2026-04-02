@@ -1,0 +1,59 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #ef4444, #1e3a8a); /* แดง → น้ำเงิน */
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* กล่องหลัก */
+.container {
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+/* กล่องเมนู */
+.menu {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* ปุ่มเมนู */
+.card {
+  width: 250px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #1e3a8a;
+  font-size: 18px;
+  font-weight: bold;
+
+  border-bottom: 6px solid #facc15; /* เหลือง */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+
+  transition: 0.3s;
+}
+
+/* hover */
+.card:hover {
+  transform: translateY(-8px);
+  background: #fff7ed;
+}
+
+/* responsive (มือถือ) */
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+}

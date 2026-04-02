@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ฝั่งซ้าย -->
+  <div class="left">
+    <h2>📊 ผลลัพธ์</h2>
+    <a href="home.html">⬅ กลับหน้าเมนู</a>
+
+    <div class="card">
+      <h3>ผลการเรียนที่ผ่านมา</h3>
+      <p>หน่วยกิตสะสม: <span id="oldCreditDisplay">-</span></p>
+      <p>เกรดเฉลี่ยสะสม: <span id="oldGPA">-</span></p>
+    </div>
+
+    <div class="card">
+      <h3>ผลการเรียนภาคปัจจุบัน</h3>
+      <p>หน่วยกิต: <span id="newCredit">-</span></p>
+      <p>เกรดเฉลี่ย: <span id="newGPA">-</span></p>
+      <p>หน่วยกิตสะสม: <span id="totalCredit">-</span></p>
+      <p>เกรดเฉลี่ยสะสม: <span id="totalGPA">-</span></p>
+    </div>
+
+    <div class="card">
+      <h3>สถานภาพ</h3>
+      <p id="status">-</p>
+    </div>
+  </div>
+
+  <!-- ฝั่งขวา -->
+  <div class="right">
+    <h2>📝 กรอกข้อมูล</h2>
+
+    <div class="card">
+      <h3>ข้อมูลสะสม</h3>
+      <input type="number" id="oldCredit" placeholder="หน่วยกิตสะสม">
+      <input type="number" id="oldPoint" placeholder="แต้มสะสม">
+    </div>
+
+    <div class="card">
+      <h3>2. กรอกข้อมูลรายวิชา</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>รหัสวิชา</th>
+            <th>หน่วยกิต</th>
+            <th>เกรด</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+
+      <button onclick="addSubject()">➕ เพิ่มรายวิชา</button>
+    </div>
+
+    <button class="calculate" onclick="calculate()">คำนวณ</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
